@@ -1,76 +1,84 @@
 {
-  "build": "27059819",
-  "revision": "0.3.4-native-build27059819",
+  "build": "27096853",
+  "revision": "0.3.5-native-build27096853",
   "original_sha256": {
-    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-english(unitedstates)(en-us)_assets_all.bundle": "e28d5a370918345604158cc02a2fd3169b018f585b2c4824ee3f134c1d42ca47",
-    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\inbuild_assets_all.bundle": "23c9aa514176d5bdb1d5b5f38e5284dbfcde5e31eded994a97646d5562830efb",
-    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\catalog_2026.12.01.12.54.15.bin": "1d665dc6d387a5b0bc3ae3f1312346e8f4e2a8d6ac78a932372da969310b2204",
-    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\catalog_2026.12.01.12.54.15.hash": "24b2fa7b378bd96ada48b56dd0f37631794cd25f7fccd1f7f3b227629038464b",
-    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\scriptableobjects_assets_all.bundle": "6b471afe7276238fb1e45bd50c1edf4f282457ebe68c1b19b6a528ceed9b401a",
-    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-locales_assets_all.bundle": "acc889db3b4981bfd0bb4c1cad0682dd238e1291699c51c5ce88b4522ce5a701",
-    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-assets-shared_assets_all.bundle": "8517babcad0608b2d2a0bb9b64ab06d0195a9784e06e72c2eb9c208ae515c2ce",
-    "ROB RUN_Data\\StreamingAssets\\aa\\settings.json": "ffaf17073c1e62b56d777c1d52828bc904e8eae5934d90775d29bad135001eb8",
-    "ROB RUN_Data\\globalgamemanagers.assets": "246873be602ece3827aadd663c1575b85d874aa875e10f314050e026958308b5"
+    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-english(unitedstates)(en-us)_assets_all.bundle": "234cef089edc3d1f665537ca2bf33e0d36f6de824f8b95178f3001ba327d8323",
+    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\inbuild_assets_all.bundle": "adb044d001e3983dcb2a027dddf17124a35bcdde473a31021488ec266b895d74",
+    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\catalog_2026.12.02.19.22.25.bin": "88ba88ae236b23726b348a72f8d3408a806822fe55c47b2cbf53e5c16fa16e1a",
+    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\catalog_2026.12.02.19.22.25.hash": "a1ed814e8c909aad103ce25b22e0c68e309ec1b182d7d47f27be9e91579bbd57",
+    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\scriptableobjects_assets_all.bundle": "cbfee405b0d93d28da889de72fcd02880d317ba16bb8f24c373f38d00d1b595f",
+    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-locales_assets_all.bundle": "c4f5bf9c5a58b17d7d076f85856c59260c7c8aaaf9dec492bf591c2b44f9360f",
+    "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-assets-shared_assets_all.bundle": "35dc5555b0ed4c4e029cad131e0ace42c04010c72a85cd032466289cb3afce8e",
+    "ROB RUN_Data\\StreamingAssets\\aa\\settings.json": "1128aff9be020d39810b568baeb3e90b814088b28231be17d5a27eaae2fa6129",
+    "ROB RUN_Data\\globalgamemanagers.assets": "76c5c63e3ede3edc5f7cb77745fe16ce3c279eb613735d20247a2feffea68925"
   },
   "files": [
     {
       "source": "data/addon/zh-cn-locales.rrpatch",
       "target": "codex_zh_addon/zh-cn-locales.bundle",
-      "sha256": "21c5e53aff549790f842c63f9f9b0b5ac4b1228089262a78d0a30916527b6d72",
+      "sha256": "2e9e14dde0f2e6c8e79e8cd3aa5e36b3993be910c3871a179667ea7f47974d52",
       "patch": {
         "format": "rrzh-gzip-v1",
         "base": "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-locales_assets_all.bundle",
-        "sha256": "c7d88b7a75565f98561f92bcdccf81e5573fdc863744f9d375e8bb1a699d198e"
+        "sha256": "419a4af81f3da21807ea066f74757f3abd953f325fb02a9fbe60fc264ba1ce0c"
       }
     },
     {
       "source": "data/addon/zh-cn-tables.rrpatch",
       "target": "codex_zh_addon/zh-cn-tables.bundle",
-      "sha256": "73d3607ab875ceb5638414bf6b76a64f7a22ed5ba62a6c6c4405e34c0c64df6e",
+      "sha256": "9d4ae0cdef80d7612439aff1e1ed318e3530ad5257a3e2d212ef288409db6d07",
       "patch": {
         "format": "rrzh-gzip-v1",
         "base": "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\localization-string-tables-english(unitedstates)(en-us)_assets_all.bundle",
-        "sha256": "d7d7af5950539727d5862938f0b24109cad723a293c97dc0c0d230446b041e1e"
+        "sha256": "0ffb422faee393cd7a008fa6e62b04956f24515d20f6ab2c79cb697417a8f3f8"
       }
     },
     {
       "source": "data/addon/font.rrpatch",
       "target": "codex_zh_addon/font-extension.bundle",
-      "sha256": "45fa51e4642938b3f7c2f1df66b1aca7516125cfa642e8ceca8ab933bad91d40",
+      "sha256": "f9936a065d29d360a6cf1952be3d5383f29d06ae6650a0623db263ed101a470f",
       "patch": {
         "format": "rrzh-gzip-v1",
         "base": "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\inbuild_assets_all.bundle",
-        "sha256": "3fbf2533adec7b5d99930583caa6ac9feca257275dd28636ac8624198c3b2f1b"
+        "sha256": "b85df34bbf3264e95b829979cc1759df48ead0f4f08323e7b22ae87076a894bf"
       }
     },
     {
       "source": "data/addon/catalog.rrpatch",
-      "target": "com.unity.addressables/catalog_2026.12.01.12.54.15.bin",
-      "sha256": "7c6ad4344b8a837d6899e017ab88e8088754b0cf4701e17e4e75929573435624",
+      "target": "com.unity.addressables/catalog_2026.12.02.19.22.25.bin",
+      "sha256": "3dd7651253e6daff051f23dbd95e10aa2a30c938dbe3e2f7808c9f221e73d99e",
       "patch": {
         "format": "rrzh-gzip-v1",
-        "base": "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\catalog_2026.12.01.12.54.15.bin",
-        "sha256": "bd494d00dc6a104ef27e167f115485842470a3bb490a3b75c14ed9e42a69f3fb"
+        "base": "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\catalog_2026.12.02.19.22.25.bin",
+        "sha256": "cd3f1403bc58e016a97ec0f7b9add116a825928a4a792d4ad9e94ed7d7848146"
       }
     },
     {
       "source": "data/addon/catalog.hash",
-      "target": "com.unity.addressables/catalog_2026.12.01.12.54.15.hash",
-      "sha256": "24b2fa7b378bd96ada48b56dd0f37631794cd25f7fccd1f7f3b227629038464b"
+      "target": "com.unity.addressables/catalog_2026.12.02.19.22.25.hash",
+      "sha256": "a1ed814e8c909aad103ce25b22e0c68e309ec1b182d7d47f27be9e91579bbd57"
     },
     {
       "source": "data/addon/locale.rrpatch",
       "target": "codex_zh_addon/locale-map.bundle",
-      "sha256": "bde7f38760e26ae565ade4930c9718d4b3461b1ee48bb557cb84a5d0d08768b6",
+      "sha256": "c24b76603beb381b1cc91566ddb1ed34e44584156e8bc9e5e5882e93cd778a35",
       "patch": {
         "format": "rrzh-gzip-v1",
         "base": "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\scriptableobjects_assets_all.bundle",
-        "sha256": "eb5984282b53d9ff02e01d3f482c3c5cba8757bb6645bf6a2c894165bb2ce26b"
+        "sha256": "c30735dd9c933fc964359efd5edf09cb85984fe5e4b3c8cad874834934ade7c1"
       }
     }
   ],
   "legacy_files": [],
   "previous_files": [
+    {
+      "codex_zh_addon\\zh-cn-locales.bundle": "21c5e53aff549790f842c63f9f9b0b5ac4b1228089262a78d0a30916527b6d72",
+      "codex_zh_addon\\zh-cn-tables.bundle": "73d3607ab875ceb5638414bf6b76a64f7a22ed5ba62a6c6c4405e34c0c64df6e",
+      "codex_zh_addon\\font-extension.bundle": "45fa51e4642938b3f7c2f1df66b1aca7516125cfa642e8ceca8ab933bad91d40",
+      "com.unity.addressables\\catalog_2026.12.01.12.54.15.bin": "7c6ad4344b8a837d6899e017ab88e8088754b0cf4701e17e4e75929573435624",
+      "com.unity.addressables\\catalog_2026.12.01.12.54.15.hash": "24b2fa7b378bd96ada48b56dd0f37631794cd25f7fccd1f7f3b227629038464b",
+      "codex_zh_addon\\locale-map.bundle": "bde7f38760e26ae565ade4930c9718d4b3461b1ee48bb557cb84a5d0d08768b6"
+    },
     {
       "codex_zh_addon\\zh-cn-locales.bundle": "720304ad3b3eaec052bb244f66db05becc62b5c8d108604292f9693f0c0b8b2d",
       "codex_zh_addon\\zh-cn-tables.bundle": "250fd10cabd9b14ab38c3f3b01e52f71f326a2616d8db0d53df614a84b5ba3e0",
@@ -143,11 +151,11 @@
     }
   ],
   "catalog_base_override": {
-    "base_catalog": "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\catalog_2026.12.01.12.54.15.bin",
-    "base_catalog_sha256": "1d665dc6d387a5b0bc3ae3f1312346e8f4e2a8d6ac78a932372da969310b2204",
-    "base_marker": "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\catalog_2026.12.01.12.54.15.hash",
-    "base_marker_sha256": "24b2fa7b378bd96ada48b56dd0f37631794cd25f7fccd1f7f3b227629038464b",
-    "inherited_base_version_fingerprint": "5da2aa55a9a51d399181ae00bf1e7358",
+    "base_catalog": "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\catalog_2026.12.02.19.22.25.bin",
+    "base_catalog_sha256": "88ba88ae236b23726b348a72f8d3408a806822fe55c47b2cbf53e5c16fa16e1a",
+    "base_marker": "ROB RUN_Data\\StreamingAssets\\aa\\StandaloneWindows64\\catalog_2026.12.02.19.22.25.hash",
+    "base_marker_sha256": "a1ed814e8c909aad103ce25b22e0c68e309ec1b182d7d47f27be9e91579bbd57",
+    "inherited_base_version_fingerprint": "82cd615b7cc7e0995dc98a1b51750778",
     "candidate_is_official_content": false,
     "real_base_update_supported": false
   },
